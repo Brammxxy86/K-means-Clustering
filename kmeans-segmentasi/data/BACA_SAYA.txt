@@ -1,0 +1,1 @@
+Letakkan file "CC GENERAL.csv" di folder ini. Unduh dari https://www.kaggle.com/datasets/arjunbhasin2013/ccdata
